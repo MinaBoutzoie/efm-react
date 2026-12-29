@@ -1,7 +1,7 @@
 
 import { useState, useEffect } from "react"
 
-const Match = () => {
+const ProgrammeCan = () => {
 
   const [matches, setMatches] = useState([])
   const [searchM, setSearchM] = useState("")
@@ -21,10 +21,14 @@ const Match = () => {
   return (
     <div className="d-flex flex-column gap-4">
 
-      <h2>Les matchs</h2>
+      <h2>Programme des matchs – CAN Maroc 2025</h2>
 
       <div className="d-flex justify-content-center">
+        <label htmlFor="recherche" className="me-2">
+          Rechercher le programme d'une équipe (ex : Maroc)
+        </label>
         <input
+          id="recherche"
           type="search"
           className="form-control w-50"
           placeholder="Rechercher une équipe..."
@@ -65,4 +69,4 @@ const Match = () => {
   )
 }
 
-export default Match
+export default ProgrammeCan

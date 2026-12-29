@@ -7,7 +7,7 @@ const Navbar = () => {
 
       <li className="nav-item">
         <Link className="nav-link text-white" to="/">
-          Accueil
+          Programme CAN
         </Link>
       </li>
 

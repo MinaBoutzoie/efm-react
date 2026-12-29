@@ -26,12 +26,12 @@ const ListDemaned = () => {
 
         <thead className="table-dark">
           <tr>
-            <th>nomCandidat</th>
-            <th>formation</th>
-            <th>secteur</th>
-            <th>duree</th>
-            <th>statut</th>
-            <th>action</th>
+            <th>Candidat</th>
+            <th>Formation</th>
+            <th>Secteur</th>
+            <th>Durée</th>
+            <th>Statut</th>
+            <th>Actions</th>
           </tr>
         </thead>
 
@@ -63,30 +63,28 @@ const ListDemaned = () => {
 
               <td>
 
-                {x.statut === "En attente" && (
-                  <>
-                    <button
-                      className="btn btn-success btn-sm me-2 mb-1"
-                      onClick={() => dispatch(Accept_demanend(x))}
-                    >
-                      Acceptée
-                    </button>
-
-                    <button
-                      className="btn btn-warning btn-sm me-2 mb-1"
-                      onClick={() => dispatch(refuse_demanend(x))}
-                    >
-                      Refusée
-                    </button>
-                  </>
-                )}
+                <button
+                  className="btn btn-success btn-sm me-2 mb-1"
+                  onClick={() => dispatch(Accept_demanend(x))}
+                >
+                  Accepter
+                </button>
 
                 <button
-                  className="btn btn-danger btn-sm mb-1"
-                  onClick={() => dispatch(supp_demaned(x.id))}
+                  className="btn btn-warning btn-sm me-2 mb-1"
+                  onClick={() => dispatch(refuse_demanend(x))}
                 >
-                  Supprimer
+                  Refuser
                 </button>
+
+                {x.statut === "En attente" && (
+                  <button
+                    className="btn btn-danger btn-sm mb-1"
+                    onClick={() => dispatch(supp_demaned(x.id))}
+                  >
+                    Supprimer
+                  </button>
+                )}
 
               </td>
 
