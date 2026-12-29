@@ -1,0 +1,85 @@
+{
+  "matches": [
+    {
+      "id": 1,
+      "equipe1": "Maroc",
+      "equipe2": "Comores",
+      "date": "2025-01-13",
+      "heure": "21:00",
+      "stade": "Complexe Mohammed V",
+      "ville": "Casablanca"
+    },
+    {
+      "id": 2,
+      "equipe1": "Maroc",
+      "equipe2": "Senegal",
+      "date": "2025-01-16",
+      "heure": "20:00",
+      "stade": "Stade Adrar",
+      "ville": "Agadir"
+    },
+    {
+      "id": 3,
+      "equipe1": "Algerie",
+      "equipe2": "Tunisie",
+      "date": "2025-01-18",
+      "heure": "19:30",
+      "stade": "Stade de Marrakech",
+      "ville": "Marrakech"
+    },
+    {
+      "id": 4,
+      "equipe1": "Egypte",
+      "equipe2": "Ghana",
+      "date": "2025-01-20",
+      "heure": "18:00",
+      "stade": "Stade Ibn Batouta",
+      "ville": "Tanger"
+    },
+    {
+      "id": 5,
+      "equipe1": "Cote d'Ivoire",
+      "equipe2": "Nigeria",
+      "date": "2025-01-22",
+      "heure": "21:00",
+      "stade": "Stade de Fes",
+      "ville": "Fes"
+    },
+    {
+      "id": 6,
+      "equipe1": "Cameroun",
+      "equipe2": "Mali",
+      "date": "2025-01-24",
+      "heure": "20:30",
+      "stade": "Stade d'Honneur",
+      "ville": "Oujda"
+    },
+    {
+      "id": 7,
+      "equipe1": "Maroc",
+      "equipe2": "Egypte",
+      "date": "2025-01-27",
+      "heure": "21:00",
+      "stade": "Complexe Sportif Prince Moulay Abdellah",
+      "ville": "Rabat"
+    },
+    {
+      "id": 8,
+      "equipe1": "Senegal",
+      "equipe2": "Algerie",
+      "date": "2025-01-29",
+      "heure": "19:00",
+      "stade": "Stade Adrar",
+      "ville": "Agadir"
+    },
+    {
+      "id": 9,
+      "equipe1": "Nigeria",
+      "equipe2": "Cameroun",
+      "date": "2025-02-01",
+      "heure": "20:00",
+      "stade": "Complexe Mohammed V",
+      "ville": "Casablanca"
+    }
+  ]
+}

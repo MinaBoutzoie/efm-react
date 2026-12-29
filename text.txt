@@ -1,0 +1,38 @@
+5.
+La relation entre Docker et Kubernetes en bref :
+1. Dockerfile : on y définit la manière de construire l'application.
+2. Docker : construit une image et l'exécute au sein d'un conteneur.
+3. Kubernetes : gère les conteneurs, les exécute, les surveille et les redémarre s'ils tombent en panne.
+Exemple :
+
+Projet React → Dockerfile → Image Docker → Kubernetes → Application en cours d'exécution.
+
+
+6.L'équivalent du GitLab Runner dans Jenkins est le Jenkins Agent (anciennement appelé Jenkins Slave).
+
+7.# 1. Build Image
+docker build -t react-app .
+
+# 2. Voir les images
+docker images
+
+# 3. Run Container
+docker run -d -p 8080:80 --name react-container react-app
+
+# 4. Voir les containers
+docker ps
+
+# 5. Voir les logs
+docker logs react-container
+
+# 6. Stop Container
+docker stop react-container
+
+# 7. Start Container
+docker start react-container
+
+# 8. Delete Container
+docker rm react-container
+
+# 9. Delete Image
+docker rmi react-app

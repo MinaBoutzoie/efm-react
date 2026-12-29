@@ -1,0 +1,45 @@
+
+image: node:20
+
+stages:
+  - install
+  - test
+  - build
+  - deploy
+
+install:
+  stage: install
+  script:
+    - npm ci
+  artifacts:
+    paths:
+      - node_modules/
+    expire_in: 1 hour
+
+test:
+  stage: test
+  dependencies:
+    - install
+  script:
+    - npm test
+
+build:
+  stage: build
+  dependencies:
+    - install
+  script:
+    - npm run build
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 week
+
+deploy:
+  stage: deploy
+  dependencies:
+    - build
+  script:
+    - echo "Deploying React Application..."
+    - echo "Deployment completed!"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
