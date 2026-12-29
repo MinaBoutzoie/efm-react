@@ -1,9 +1,9 @@
-
-image: node:20
+image: node:22
 
 stages:
   - install
   - test
+  - sonarqube
   - build
   - deploy
 
@@ -18,15 +18,20 @@ install:
 
 test:
   stage: test
-  dependencies:
-    - install
   script:
     - npm test
 
+sonarqube:
+  stage: sonarqube
+  image:
+    name: sonarsource/sonar-scanner-cli:latest
+    entrypoint: [""]
+  script:
+    # SONAR_HOST_URL et SONAR_TOKEN : variables CI/CD du projet GitLab
+    - sonar-scanner -Dsonar.host.url="$SONAR_HOST_URL" -Dsonar.token="$SONAR_TOKEN"
+
 build:
   stage: build
-  dependencies:
-    - install
   script:
     - npm run build
   artifacts:
@@ -36,8 +41,6 @@ build:
 
 deploy:
   stage: deploy
-  dependencies:
-    - build
   script:
     - echo "Deploying React Application..."
     - echo "Deployment completed!"
