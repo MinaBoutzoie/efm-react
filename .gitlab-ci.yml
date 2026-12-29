@@ -20,6 +20,10 @@ test:
   stage: test
   script:
     - npm test
+  artifacts:
+    paths:
+      - coverage/
+    expire_in: 1 hour
 
 sonarqube:
   stage: sonarqube
