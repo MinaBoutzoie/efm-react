@@ -6,6 +6,12 @@ export default defineConfig({
   plugins: [react()],
 
   test: {
-    environment: "jsdom"
+    environment: "jsdom",
+
+    coverage: {
+      provider: "v8",
+      reporter: ["text", "lcov"],
+      include: ["src/**/*.{js,jsx}"]
+    }
   }
 })
